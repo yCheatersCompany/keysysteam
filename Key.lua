@@ -1,4 +1,463 @@
---!nocheck
---!nolint
--- Obscura [8c00450fc21d9784]
-local IIIl1I1IlIIll={ServiceId=38641,PlatoSecret="f2f58055-26ad-4e9a-91e1-f57d8a8afe03",Secret="Hydrogen125125",MainScriptURL="https://raw.githubusercontent.com/yCheatersCompany/keysysteam/refs/heads/main/script.lua",ShowDiscord=false,DiscordURL="",ShowInstagram=false,InstagramURL="",ShowYoutube=false,YoutubeURL="",KeyFileName="HydrogenKey.txt",OldGuiName="",MainGuiName="",HubName="HYDROGEN PROJECT NEXT",HubDescription="KEY AUTHENTICATION  |  PLATOBOOST"} local _lI1Il11llll=2^32 local _0xa9b9e44=_lI1Il11llll - 1 local function l11llII1ll1I1(llII11lI,_0x18517e3f) local _ouortrgublb,_0x9e952=0,1 while llII11lI~=0 or _0x18517e3f~=0 do local _ltgzrjcef,_II1III11I111I=llII11lI%2,_0x18517e3f%2 local _0x380748=(_ltgzrjcef+_II1III11I111I)%2 _ouortrgublb=_ouortrgublb+_0x380748*_0x9e952 llII11lI=math.floor(llII11lI/2) _0x18517e3f=math.floor(_0x18517e3f/2) _0x9e952=_0x9e952*2 end return _ouortrgublb%_lI1Il11llll end local function _Il1I11lll(_Il1IIlIIl1,_rc_gtjciksdn,_0xb03e741,...) local _dost_uph if _rc_gtjciksdn then _Il1IIlIIl1=_Il1IIlIIl1%_lI1Il11llll _rc_gtjciksdn=_rc_gtjciksdn%_lI1Il11llll _dost_uph=l11llII1ll1I1(_Il1IIlIIl1,_rc_gtjciksdn) if _0xb03e741 then _dost_uph=_Il1I11lll(_dost_uph,_0xb03e741,...) end return _dost_uph elseif _Il1IIlIIl1 then return _Il1IIlIIl1%_lI1Il11llll else return 0 end end local function _0x402e(llI111IIlIIlI1,_gbwsdtutz,_fhtrxue,...) local _ber_gyqdggt if _gbwsdtutz then llI111IIlIIlI1=llI111IIlIIlI1%_lI1Il11llll _gbwsdtutz=_gbwsdtutz%_lI1Il11llll _ber_gyqdggt=(llI111IIlIIlI1+_gbwsdtutz - l11llII1ll1I1(llI111IIlIIlI1,_gbwsdtutz))/2 if _fhtrxue then _ber_gyqdggt=_0x402e(_ber_gyqdggt,_fhtrxue,...) end return _ber_gyqdggt elseif llI111IIlIIlI1 then return llI111IIlIIlI1%_lI1Il11llll else return _0xa9b9e44 end end local function _co__jiuo(_cyygcy_) return _0xa9b9e44 - _cyygcy_ end local function _sjdjnrdfd_rms(_0x7458742,_uingslfnxrdpu) if _uingslfnxrdpu<0 then return lshift(_0x7458742,-_uingslfnxrdpu) end return math.floor(_0x7458742%2^32/2^_uingslfnxrdpu) end local function _0x408d(_tvlucvxdvfue,_hjmztbxzbqp) if _hjmztbxzbqp>31 or _hjmztbxzbqp<-31 then return 0 end return _sjdjnrdfd_rms(_tvlucvxdvfue%_lI1Il11llll,_hjmztbxzbqp) end local function _1I1l111III(_nstplpx,_0xc6881e1) if _0xc6881e1<0 then return _0x408d(_nstplpx,-_0xc6881e1) end return _nstplpx*2^_0xc6881e1%2^32 end local function _jzsitaen(I1IlI11I11lll,_0x3628a) I1IlI11I11lll=I1IlI11I11lll%_lI1Il11llll _0x3628a=_0x3628a%32 local I1llII1Il1I1=_0x402e(I1IlI11I11lll,2^_0x3628a - 1) return _0x408d(I1IlI11I11lll,_0x3628a)+_1I1l111III(I1llII1Il1I1,32 - _0x3628a) end local __ojdkbu={0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2} local function _luhxtwxnreqnn(_1Ill1I1llI) return string.gsub(_1Ill1I1llI,".",function(IIllllIl) return string.format("%02x",string.byte(IIllllIl)) end) end local function _0xa6d67e98(_0x2fde5f9,I1I1l111l1I1II) local lIIllIl111ll="" for _0x3652bb0=1,I1I1l111l1I1II do local _jqovprxefnkvf=_0x2fde5f9%256 lIIllIl111ll=string.char(_jqovprxefnkvf)..lIIllIl111ll _0x2fde5f9=(_0x2fde5f9 - _jqovprxefnkvf)/256 end return lIIllIl111ll end local function _I111lI1lI1l1(IIIll1IlllIllI,_bqo_kay) local __ivvkezdza=0 for _vgzossqklfz=_bqo_kay,_bqo_kay+3 do __ivvkezdza=__ivvkezdza*256+string.byte(IIIll1IlllIllI,_vgzossqklfz) end return __ivvkezdza end local function _0x73df28(_niwgeap,_0x8c1b4a21) local l1I1l11l1=64 - (_0x8c1b4a21+9)%64 _0x8c1b4a21=_0xa6d67e98(8*_0x8c1b4a21,8) _niwgeap=_niwgeap.."\128"..string.rep("\000",l1I1l11l1).._0x8c1b4a21 assert(#_niwgeap%64==0) return _niwgeap end local function _ogpbawgezh(_IllIlIIIl1) _IllIlIIIl1[1]=0x6a09e667 _IllIlIIIl1[2]=0xbb67ae85 _IllIlIIIl1[3]=0x3c6ef372 _IllIlIIIl1[4]=0xa54ff53a _IllIlIIIl1[5]=0x510e527f _IllIlIIIl1[6]=0x9b05688c _IllIlIIIl1[7]=0x1f83d9ab _IllIlIIIl1[8]=0x5be0cd19 return _IllIlIIIl1 end local function _IllIlIIl11ll(_adylfzktjqmax,_phknvuzzwyj,_k_ietddibxm) local lllI1Illll={} for _0x54daeb6d=1,16 do lllI1Illll[_0x54daeb6d]=_I111lI1lI1l1(_adylfzktjqmax,_phknvuzzwyj+(_0x54daeb6d - 1)*4) end for _0x96bddbb=17,64 do local _saqiqoid=lllI1Illll[_0x96bddbb - 15] local _0xeca0=_Il1I11lll(_jzsitaen(_saqiqoid,7),_jzsitaen(_saqiqoid,18),_0x408d(_saqiqoid,3)) _saqiqoid=lllI1Illll[_0x96bddbb - 2] lllI1Illll[_0x96bddbb]=(lllI1Illll[_0x96bddbb - 16]+_0xeca0+lllI1Illll[_0x96bddbb - 7]+_Il1I11lll(_jzsitaen(_saqiqoid,17),_jzsitaen(_saqiqoid,19),_0x408d(_saqiqoid,10)))%_lI1Il11llll end local _0x5f72bc3,_fxnxtlww,llIlIl1l1,Il1II1Ill1lll,_0x1e221b92,_mu_e_n_u,llII1lIIl,l11II111I1111=_k_ietddibxm[1],_k_ietddibxm[2],_k_ietddibxm[3],_k_ietddibxm[4],_k_ietddibxm[5],_k_ietddibxm[6],_k_ietddibxm[7],_k_ietddibxm[8] for I1l1l1ll=1,64 do local _0x896a13=_Il1I11lll(_jzsitaen(_0x5f72bc3,2),_jzsitaen(_0x5f72bc3,13),_jzsitaen(_0x5f72bc3,22)) local _lIllIlIIlll=_Il1I11lll(_0x402e(_0x5f72bc3,_fxnxtlww),_0x402e(_0x5f72bc3,llIlIl1l1),_0x402e(_fxnxtlww,llIlIl1l1)) local _0x2722=(_0x896a13+_lIllIlIIlll)%_lI1Il11llll local _0x77547d33=_Il1I11lll(_jzsitaen(_0x1e221b92,6),_jzsitaen(_0x1e221b92,11),_jzsitaen(_0x1e221b92,25)) local _0x3d27f78=_Il1I11lll(_0x402e(_0x1e221b92,_mu_e_n_u),_0x402e(_co__jiuo(_0x1e221b92),llII1lIIl)) local _rcglozelihn=(l11II111I1111+_0x77547d33+_0x3d27f78+__ojdkbu[I1l1l1ll]+lllI1Illll[I1l1l1ll])%_lI1Il11llll l11II111I1111=llII1lIIl llII1lIIl=_mu_e_n_u _mu_e_n_u=_0x1e221b92 _0x1e221b92=(Il1II1Ill1lll+_rcglozelihn)%_lI1Il11llll Il1II1Ill1lll=llIlIl1l1 llIlIl1l1=_fxnxtlww _fxnxtlww=_0x5f72bc3 _0x5f72bc3=(_rcglozelihn+_0x2722)%_lI1Il11llll end _k_ietddibxm[1]=(_k_ietddibxm[1]+_0x5f72bc3)%_lI1Il11llll _k_ietddibxm[2]=(_k_ietddibxm[2]+_fxnxtlww)%_lI1Il11llll _k_ietddibxm[3]=(_k_ietddibxm[3]+llIlIl1l1)%_lI1Il11llll _k_ietddibxm[4]=(_k_ietddibxm[4]+Il1II1Ill1lll)%_lI1Il11llll _k_ietddibxm[5]=(_k_ietddibxm[5]+_0x1e221b92)%_lI1Il11llll _k_ietddibxm[6]=(_k_ietddibxm[6]+_mu_e_n_u)%_lI1Il11llll _k_ietddibxm[7]=(_k_ietddibxm[7]+llII1lIIl)%_lI1Il11llll _k_ietddibxm[8]=(_k_ietddibxm[8]+l11II111I1111)%_lI1Il11llll end local function _II11lIllIIIl(l111lll11lII) l111lll11lII=_0x73df28(l111lll11lII,#l111lll11lII) local _0x784c=_ogpbawgezh({}) for _0x747d=1,#l111lll11lII,64 do _IllIlIIl11ll(l111lll11lII,_0x747d,_0x784c) end return _luhxtwxnreqnn(_0xa6d67e98(_0x784c[1],4).._0xa6d67e98(_0x784c[2],4).._0xa6d67e98(_0x784c[3],4).._0xa6d67e98(_0x784c[4],4).._0xa6d67e98(_0x784c[5],4).._0xa6d67e98(_0x784c[6],4).._0xa6d67e98(_0x784c[7],4).._0xa6d67e98(_0x784c[8],4)) end local _lzedvdmdv local IlIIIllllI={["\\"]="\\",["\""]="\"",["\008"]="b",["\012"]="f",["\010"]="n",["\013"]="r",["\009"]="t"} local lIIIl11llll={["/"]="/"} for _0x64730e,II1I111I11IllI in pairs(IlIIIllllI) do lIIIl11llll[II1I111I11IllI]=_0x64730e end local _0xf754bbbb=function(_zmobasik) return "\\"..(IlIIIllllI[_zmobasik] or string.format("u%04x",_zmobasik:byte())) end local lIIIIll1I1l1l=function(_0x40360de) return "null" end local __ojdkbu=function(_cfqjpcrrfch,_sukgedmt) local _huwtupgbl={} _sukgedmt=_sukgedmt or {} if _sukgedmt[_cfqjpcrrfch] then error("circular reference") end _sukgedmt[_cfqjpcrrfch]=true if rawget(_cfqjpcrrfch,1)~=nil or next(_cfqjpcrrfch)==nil then local _I11111IIlI=0 for _qwnwrhmgquui in pairs(_cfqjpcrrfch) do if type(_qwnwrhmgquui)~="number" then error("invalid table: mixed or invalid key types") end _I11111IIlI=_I11111IIlI+1 end if _I11111IIlI~=#_cfqjpcrrfch then error("invalid table: sparse array") end for IlllI11l1,I1llIIIIIIIl in ipairs(_cfqjpcrrfch) do table.insert(_huwtupgbl,_lzedvdmdv(I1llIIIIIIIl,_sukgedmt)) end _sukgedmt[_cfqjpcrrfch]=nil return "["..table.concat(_huwtupgbl,",").."]" else for _qtaddqhdiroey,_gujygct in pairs(_cfqjpcrrfch) do if type(_qtaddqhdiroey)~="string" then error("invalid table: mixed or invalid key types") end table.insert(_huwtupgbl,_lzedvdmdv(_qtaddqhdiroey,_sukgedmt)..":".._lzedvdmdv(_gujygct,_sukgedmt)) end _sukgedmt[_cfqjpcrrfch]=nil return "{"..table.concat(_huwtupgbl,",").."}" end end local l1l1IIlII11l=function(_IIllI111) return "\"".._IIllI111:gsub("[%z\001-\031\\\"]",_0xf754bbbb).."\"" end local _0xf7af522=function(_pmvmviaweydh) if _pmvmviaweydh~=_pmvmviaweydh or _pmvmviaweydh<=-math.huge or _pmvmviaweydh>=math.huge then error("unexpected number value '"..tostring(_pmvmviaweydh).."'") end return string.format("%.14g",_pmvmviaweydh) end local _cafncmwau={["nil"]=lIIIIll1I1l1l,["table"]=__ojdkbu,["string"]=l1l1IIlII11l,["number"]=_0xf7af522,["boolean"]=tostring} _lzedvdmdv=function(_0x9d93f,_loenuxndo) local _vvutxqx_fwv=type(_0x9d93f) local _gtgtfnnak=_cafncmwau[_vvutxqx_fwv] if _gtgtfnnak then return _gtgtfnnak(_0x9d93f,_loenuxndo) end error("unexpected type '".._vvutxqx_fwv.."'") end local I1II11IlIII=function(_wgqmsrelneyaj) return _lzedvdmdv(_wgqmsrelneyaj) end local IIIIIl1I local _0xc188471=function(...) local _0x1d7e23={} for _0x28ac=1,select("#",...) do _0x1d7e23[select(_0x28ac,...)]=true end return _0x1d7e23 end local IlI1I11111llI=_0xc188471(" ","\009","\013","\010") local _0xb25a7f8a=_0xc188471(" ","\009","\013","\010","]","}",",") local _I1I1Il1l=_0xc188471("\\","/","\"","b","f","n","r","t","u") local __yw_rbluhryt=_0xc188471("true","false","null") local _0x85a27c={["true"]=true,["false"]=false,["null"]=nil} local III11I1l1I11=function(_11Ill1Il1Ill1,Il11l1lI,I1IllIIlI,_0x49b3f4e) for _0x2e2e4b=Il11l1lI,#_11Ill1Il1Ill1 do if I1IllIIlI[_11Ill1Il1Ill1:sub(_0x2e2e4b,_0x2e2e4b)]~=_0x49b3f4e then return _0x2e2e4b end end return #_11Ill1Il1Ill1+1 end local _11l1I11lIIIll=function(lIIl1I1llI1,_0x97e1b,_vuetobgxumx) local _jkxfdvzo=1 local _0x1455c56=1 for _zz_duyzfcon=1,_0x97e1b - 1 do _0x1455c56=_0x1455c56+1 if lIIl1I1llI1:sub(_zz_duyzfcon,_zz_duyzfcon)=="\010" then _jkxfdvzo=_jkxfdvzo+1 _0x1455c56=1 end end error(string.format("%s at line %d col %d",_vuetobgxumx,_jkxfdvzo,_0x1455c56)) end local _tctxyis=function(_0xcda55e30) local IlIlIlIII1I=math.floor if _0xcda55e30<=0x7f then return string.char(_0xcda55e30) elseif _0xcda55e30<=0x7ff then return string.char(IlIlIlIII1I(_0xcda55e30/64)+192,_0xcda55e30%64+128) elseif _0xcda55e30<=0xffff then return string.char(IlIlIlIII1I(_0xcda55e30/4096)+224,IlIlIlIII1I(_0xcda55e30%4096/64)+128,_0xcda55e30%64+128) elseif _0xcda55e30<=0x10ffff then return string.char(IlIlIlIII1I(_0xcda55e30/262144)+240,IlIlIlIII1I(_0xcda55e30%262144/4096)+128,IlIlIlIII1I(_0xcda55e30%4096/64)+128,_0xcda55e30%64+128) end error(string.format("invalid unicode codepoint '%x'",_0xcda55e30)) end local _0x560e1d=function(_nqjeknd) local _l11III1IIll1l=tonumber(_nqjeknd:sub(1,4),16) local _0x2d51=tonumber(_nqjeknd:sub(7,10),16) if _0x2d51 then return _tctxyis((_l11III1IIll1l - 0xd800)*0x400+_0x2d51 - 0xdc00+0x10000) else return _tctxyis(_l11III1IIll1l) end end local lIIIIlII=function(IIIl1Ill,_1IIl11l11) local llI11I1I1lI1I="" local _11ll11II1=_1IIl11l11+1 local _0x65f02=_11ll11II1 while _11ll11II1<=#IIIl1Ill do local _rpsxlujnmenf=IIIl1Ill:byte(_11ll11II1) if _rpsxlujnmenf<32 then _11l1I11lIIIll(IIIl1Ill,_11ll11II1,"control character in string") elseif _rpsxlujnmenf==92 then llI11I1I1lI1I=llI11I1I1lI1I..IIIl1Ill:sub(_0x65f02,_11ll11II1 - 1) _11ll11II1=_11ll11II1+1 local _1Illl11Il=IIIl1Ill:sub(_11ll11II1,_11ll11II1) if _1Illl11Il=="u" then local _gyszraylr=IIIl1Ill:match("^[dD][89aAbB]%x%x\\u%x%x%x%x",_11ll11II1+1) or IIIl1Ill:match("^%x%x%x%x",_11ll11II1+1) or _11l1I11lIIIll(IIIl1Ill,_11ll11II1 - 1,"invalid unicode escape in string") llI11I1I1lI1I=llI11I1I1lI1I.._0x560e1d(_gyszraylr) _11ll11II1=_11ll11II1+#_gyszraylr else if not _I1I1Il1l[_1Illl11Il] then _11l1I11lIIIll(IIIl1Ill,_11ll11II1 - 1,"invalid escape char '".._1Illl11Il.."' in string") end llI11I1I1lI1I=llI11I1I1lI1I..lIIIl11llll[_1Illl11Il] end _0x65f02=_11ll11II1+1 elseif _rpsxlujnmenf==34 then llI11I1I1lI1I=llI11I1I1lI1I..IIIl1Ill:sub(_0x65f02,_11ll11II1 - 1) return llI11I1I1lI1I,_11ll11II1+1 end _11ll11II1=_11ll11II1+1 end _11l1I11lIIIll(IIIl1Ill,_1IIl11l11,"expected closing quote for string") end local IIllI1Il1ll1=function(_0x57be9b6,_0x8897059) local I1IIlll1ll=III11I1l1I11(_0x57be9b6,_0x8897059,_0xb25a7f8a) local _IlII1II1lIIl=_0x57be9b6:sub(_0x8897059,I1IIlll1ll - 1) local _jcqzpvgdplyom=tonumber(_IlII1II1lIIl) if not _jcqzpvgdplyom then _11l1I11lIIIll(_0x57be9b6,_0x8897059,"invalid number '".._IlII1II1lIIl.."'") end return _jcqzpvgdplyom,I1IIlll1ll end local _0xc60b=function(_0x6c4cf32,_mutydkynyuh) local _0xd033e=III11I1l1I11(_0x6c4cf32,_mutydkynyuh,_0xb25a7f8a) local l11I1ll1ll1I=_0x6c4cf32:sub(_mutydkynyuh,_0xd033e - 1) if not __yw_rbluhryt[l11I1ll1ll1I] then _11l1I11lIIIll(_0x6c4cf32,_mutydkynyuh,"invalid literal '"..l11I1ll1ll1I.."'") end return _0x85a27c[l11I1ll1ll1I],_0xd033e end local _0x10218932=function(I1llII1lII,_0x8183) local _IlIlI1l={} local _0x853ef1e=1 _0x8183=_0x8183+1 while 1 do local III11llIlIll _0x8183=III11I1l1I11(I1llII1lII,_0x8183,IlI1I11111llI,true) if I1llII1lII:sub(_0x8183,_0x8183)=="]" then _0x8183=_0x8183+1 break end III11llIlIll,_0x8183=IIIIIl1I(I1llII1lII,_0x8183) _IlIlI1l[_0x853ef1e]=III11llIlIll _0x853ef1e=_0x853ef1e+1 _0x8183=III11I1l1I11(I1llII1lII,_0x8183,IlI1I11111llI,true) local __jijrybatmdqy=I1llII1lII:sub(_0x8183,_0x8183) _0x8183=_0x8183+1 if __jijrybatmdqy=="]" then break end if __jijrybatmdqy~="," then _11l1I11lIIIll(I1llII1lII,_0x8183,"expected ']' or ','") end end return _IlIlI1l,_0x8183 end local I11l1111ll=function(_0x78d846,_gtljaapwszwg) local _0x9136b3={} _gtljaapwszwg=_gtljaapwszwg+1 while 1 do local _0xc0cb934,_ou_ufmzxmk _gtljaapwszwg=III11I1l1I11(_0x78d846,_gtljaapwszwg,IlI1I11111llI,true) if _0x78d846:sub(_gtljaapwszwg,_gtljaapwszwg)=="}" then _gtljaapwszwg=_gtljaapwszwg+1 break end if _0x78d846:sub(_gtljaapwszwg,_gtljaapwszwg)~="\"" then _11l1I11lIIIll(_0x78d846,_gtljaapwszwg,"expected string for key") end _0xc0cb934,_gtljaapwszwg=IIIIIl1I(_0x78d846,_gtljaapwszwg) _gtljaapwszwg=III11I1l1I11(_0x78d846,_gtljaapwszwg,IlI1I11111llI,true) if _0x78d846:sub(_gtljaapwszwg,_gtljaapwszwg)~=":" then _11l1I11lIIIll(_0x78d846,_gtljaapwszwg,"expected ':' after key") end _gtljaapwszwg=III11I1l1I11(_0x78d846,_gtljaapwszwg+1,IlI1I11111llI,true) _ou_ufmzxmk,_gtljaapwszwg=IIIIIl1I(_0x78d846,_gtljaapwszwg) _0x9136b3[_0xc0cb934]=_ou_ufmzxmk _gtljaapwszwg=III11I1l1I11(_0x78d846,_gtljaapwszwg,IlI1I11111llI,true) local _0xdb47b=_0x78d846:sub(_gtljaapwszwg,_gtljaapwszwg) _gtljaapwszwg=_gtljaapwszwg+1 if _0xdb47b=="}" then break end if _0xdb47b~="," then _11l1I11lIIIll(_0x78d846,_gtljaapwszwg,"expected '}' or ','") end end return _0x9136b3,_gtljaapwszwg end local _0x6e9789={["\""]=lIIIIlII,["0"]=IIllI1Il1ll1,["1"]=IIllI1Il1ll1,["2"]=IIllI1Il1ll1,["3"]=IIllI1Il1ll1,["4"]=IIllI1Il1ll1,["5"]=IIllI1Il1ll1,["6"]=IIllI1Il1ll1,["7"]=IIllI1Il1ll1,["8"]=IIllI1Il1ll1,["9"]=IIllI1Il1ll1,["-"]=IIllI1Il1ll1,["t"]=_0xc60b,["f"]=_0xc60b,["n"]=_0xc60b,["["]=_0x10218932,["{"]=I11l1111ll} IIIIIl1I=function(l1I11lIII11l,Il1Il11I1) local _0x1d8967=l1I11lIII11l:sub(Il1Il11I1,Il1Il11I1) local _jryrytjaxjzjd=_0x6e9789[_0x1d8967] if _jryrytjaxjzjd then return _jryrytjaxjzjd(l1I11lIII11l,Il1Il11I1) end _11l1I11lIIIll(l1I11lIII11l,Il1Il11I1,"unexpected character '".._0x1d8967.."'") end local lI11I11Il1ll=function(_ll1II1IlIl) if type(_ll1II1IlIl)~="string" then error("expected argument of type string, got "..type(_ll1II1IlIl)) end local _1llll1lIl1lI1,_cciqazabo=IIIIIl1I(_ll1II1IlIl,III11I1l1I11(_ll1II1IlIl,1,IlI1I11111llI,true)) _cciqazabo=III11I1l1I11(_ll1II1IlIl,_cciqazabo,IlI1I11111llI,true) if _cciqazabo<=#_ll1II1IlIl then _11l1I11lIIIll(_ll1II1IlIl,_cciqazabo,"trailing garbage") end return _1llll1lIl1lI1 end local _IllIIll1l1I,_jhhdzmsusi,_0xaf0f=I1II11IlIII,lI11I11Il1ll,_II11lIllIIIl local _0x7b1ea=true local function _qvjkzajcxighr(_jscnbykcgza) local _gyripcrk=request or http_request or syn_request or (http and http.request) if not _gyripcrk then return nil,"HTTP requests not supported" end local lI1llll1I,_mbxhgbg=pcall(function() return _gyripcrk(_jscnbykcgza) end) if lI1llll1I and type(_mbxhgbg)=="table" then return _mbxhgbg else return nil,"Connection Error: "..tostring(_mbxhgbg or "Unknown") end end local _0x83520=setclipboard or toclipboard or function()  end local _ijx_eutx,_0x9002573,_11ll1lIl,_txqhrkui,_lII11lIl=string.char,tostring,os.time,math.random,math.floor local _jfyjghd_xvqs=gethwid or function() return game:GetService("RbxAnalyticsService"):GetClientId() end local _0xcb121672,_I1l1l1I1l="",0 local _0xf5395b="https://api.platoboost.com" local function _zmqqtdmgsddrq() local _vscogfgkovox,III111l1ll1=_qvjkzajcxighr({Url=_0xf5395b.."/public/connectivity",Method="GET"}) if not _vscogfgkovox or (_vscogfgkovox.StatusCode~=200 and _vscogfgkovox.StatusCode~=429) then _0xf5395b="https://api.platoboost.net" local _0x3e0c5,lllI1lll1=_qvjkzajcxighr({Url=_0xf5395b.."/public/connectivity",Method="GET"}) if not _0x3e0c5 then return false end end return true end local function l1l1l11I() local _lII111III1Ill="" for _1IlIllI11I1lI=1,16 do _lII111III1Ill=_lII111III1Ill.._ijx_eutx(_lII11lIl(_txqhrkui()*(122 - 97+1))+97) end return _lII111III1Ill end local function _ixlfpft() local _lI1IlIIlll1I=_zmqqtdmgsddrq() if not _lI1IlIIlll1I then return false,"Delta/Network Error! Use VPN or change Executor." end if _I1l1l1I1l+(10*60)<_11ll1lIl() then local _0x4e77e,_ll1Il111lIl=_qvjkzajcxighr({Url=_0xf5395b.."/public/start",Method="POST",Body=_IllIIll1l1I({service=IIIl1I1IlIIll.ServiceId,identifier=_0xaf0f(_jfyjghd_xvqs())}),Headers={["Content-Type"]="application/json"}}) if _0x4e77e and _0x4e77e.StatusCode==200 then local __zrswemhlwth=_jhhdzmsusi(_0x4e77e.Body) if __zrswemhlwth.success then _0xcb121672=__zrswemhlwth.data.url _I1l1l1I1l=_11ll1lIl() return true,_0xcb121672 end end return false,_ll1Il111lIl or "Server Unreachable" end return true,_0xcb121672 end local function Illll1Il11lII1(_lIlI11Ill) _lIlI11Ill=tostring(_lIlI11Ill or ""):gsub("^%s+",""):gsub("%s+$","") if _lIlI11Ill=="" then return false,"Enter a key first." end if not _zmqqtdmgsddrq() then return false,"Platoboost is unreachable. Check your connection." end local _0x735a48=l1l1l11I() local _lIlI1I1IIll=_0xaf0f(_jfyjghd_xvqs()) local I11I1lI11=_0xf5395b.."/public/whitelist/".._0x9002573(IIIl1I1IlIIll.ServiceId).."?identifier=".._lIlI1I1IIll.."&key=".._lIlI11Ill if _0x7b1ea then I11I1lI11=I11I1lI11.."&nonce=".._0x735a48 end local _zaztugd_ncre_,_rfdkqqqveq=_qvjkzajcxighr({Url=I11I1lI11,Method="GET"}) if _zaztugd_ncre_ and _zaztugd_ncre_.StatusCode==200 then local _gfdpqlmcl,lIlIllIl1I=pcall(_jhhdzmsusi,_zaztugd_ncre_.Body) if _gfdpqlmcl and lIlIllIl1I and lIlIllIl1I.success==true and lIlIllIl1I.data and lIlIllIl1I.data.valid==true then if _0x7b1ea and lIlIllIl1I.data.hash~=_0xaf0f("true".."-".._0x735a48.."-"..IIIl1I1IlIIll.PlatoSecret) then return false,"Integrity check failed." end if writefile then pcall(writefile,IIIl1I1IlIIll.KeyFileName,_lIlI11Ill) end return true,"Success" end if not (_lIlI11Ill:sub(1,4)=="KEY_") then return false,(_gfdpqlmcl and lIlIllIl1I and lIlIllIl1I.message) or "Invalid key." end elseif _zaztugd_ncre_ and _zaztugd_ncre_.StatusCode==429 then return false,"Rate limited. Wait a moment and retry." elseif not _zaztugd_ncre_ then return false,_rfdkqqqveq or "Connection error." end if _lIlI11Ill:sub(1,4)=="KEY_" then local l1Il1llI1lI1=l1l1l11I() local _gwisrnfnzcs={identifier=_lIlI1I1IIll,key=_lIlI11Ill} if _0x7b1ea then _gwisrnfnzcs.nonce=l1Il1llI1lI1 end local _t_anzcgbhg,_ll1lll1I1lllI=_qvjkzajcxighr({Url=_0xf5395b.."/public/redeem/".._0x9002573(IIIl1I1IlIIll.ServiceId),Method="POST",Body=_IllIIll1l1I(_gwisrnfnzcs),Headers={["Content-Type"]="application/json"}}) if _t_anzcgbhg and _t_anzcgbhg.StatusCode==200 then local _0xe9fc,IIIlIIlIlI1111=pcall(_jhhdzmsusi,_t_anzcgbhg.Body) if _0xe9fc and IIIlIIlIlI1111 and IIIlIIlIlI1111.success and IIIlIIlIlI1111.data and IIIlIIlIlI1111.data.valid then if _0x7b1ea and IIIlIIlIlI1111.data.hash~=_0xaf0f("true".."-"..l1Il1llI1lI1.."-"..IIIl1I1IlIIll.PlatoSecret) then return false,"Integrity check failed." end if writefile then pcall(writefile,IIIl1I1IlIIll.KeyFileName,_lIlI11Ill) end return true,"Success" end return false,(_0xe9fc and IIIlIIlIlI1111 and IIIlIIlIlI1111.message) or "Key redemption failed." end return false,_ll1lll1I1lllI or "Key redemption failed." end return false,"Invalid key." end local function _tocodxzjhnu() if IIIl1I1IlIIll.MainScriptURL=="PASTE_RAW_GITHUB_URL_HERE" or not IIIl1I1IlIIll.MainScriptURL:match("^https://raw%.githubusercontent%.com/") then warn("[Hydrogen] Configure MainScriptURL with the raw GitHub URL before launching.") return end local _jcxdebovzu=game:GetService("Players").LocalPlayer local _mvyrvqkpfiwg=_jcxdebovzu:WaitForChild("PlayerGui") if _mvyrvqkpfiwg:FindFirstChild(IIIl1I1IlIIll.OldGuiName) then _mvyrvqkpfiwg[IIIl1I1IlIIll.OldGuiName]:Destroy() task.wait(0.1) end _G[IIIl1I1IlIIll.Secret]=true loadstring(game:HttpGet(IIIl1I1IlIIll.MainScriptURL))() end local function _0x14b45e() local _0x1b33db=game:GetService("Players").LocalPlayer local _0xcc4f04=game:GetService("CoreGui") local _0x7bd3cac4=pcall(function() return _0xcc4f04 end) and _0xcc4f04 or _0x1b33db:WaitForChild("PlayerGui") if _0x7bd3cac4:FindFirstChild("Hydrogen_KeySystem") then _0x7bd3cac4.Hydrogen_KeySystem:Destroy() end local _snepperjxoj=Instance.new("ScreenGui",_0x7bd3cac4) _snepperjxoj.Name="Hydrogen_KeySystem" _snepperjxoj.ResetOnSpawn=false _snepperjxoj.DisplayOrder=999 _snepperjxoj.ZIndexBehavior=Enum.ZIndexBehavior.Sibling local _0xf5c50=Instance.new("Frame",_snepperjxoj) _0xf5c50.Size=UDim2.new(0,360,0,420) _0xf5c50.Position=UDim2.new(0.5,-180,0.5,-210) _0xf5c50.BackgroundColor3=Color3.fromRGB(12,20,42) _0xf5c50.BorderSizePixel=0 _0xf5c50.Active=true _0xf5c50.Draggable=true Instance.new("UICorner",_0xf5c50).CornerRadius=UDim.new(0,15) local _0xce88=Instance.new("UIStroke",_0xf5c50) _0xce88.Thickness=1.5 _0xce88.Color=Color3.fromRGB(91,75,170) _0xce88.Transparency=0.08 local _11IIIl11111=Instance.new("TextButton",_0xf5c50) _11IIIl11111.Size=UDim2.new(0,30,0,30) _11IIIl11111.Position=UDim2.new(1,-35,0,10) _11IIIl11111.BackgroundTransparency=1 _11IIIl11111.Text="X" _11IIIl11111.TextColor3=Color3.fromRGB(255,50,50) _11IIIl11111.Font=Enum.Font.GothamBold _11IIIl11111.TextSize=18 _11IIIl11111.ZIndex=10 _11IIIl11111.MouseButton1Click:Connect(function() _snepperjxoj:Destroy() end) local _bddgndrkrse=Instance.new("TextLabel",_0xf5c50) _bddgndrkrse.Size=UDim2.new(1,0,0,50) _bddgndrkrse.Text=IIIl1I1IlIIll.HubName _bddgndrkrse.BackgroundColor3=Color3.fromRGB(20,31,61) _bddgndrkrse.TextColor3=Color3.fromRGB(174,153,255) _bddgndrkrse.Font=Enum.Font.GothamBold _bddgndrkrse.TextSize=16 Instance.new("UICorner",_bddgndrkrse).CornerRadius=UDim.new(0,15) local IIl1ll1I=Instance.new("TextLabel",_0xf5c50) IIl1ll1I.Size=UDim2.new(0.9,0,0,50) IIl1ll1I.Position=UDim2.new(0.05,0,0,50) IIl1ll1I.BackgroundTransparency=1 IIl1ll1I.Text=IIIl1I1IlIIll.HubDescription IIl1ll1I.TextColor3=Color3.fromRGB(174,153,255) IIl1ll1I.Font=Enum.Font.GothamBold IIl1ll1I.TextSize=14 IIl1ll1I.TextWrapped=true local function _0x6b636734(_b_vdgkncw) local _0x23eb9ec2=Instance.new("UIStroke") _0x23eb9ec2.Name="HydrogenAccent" _0x23eb9ec2.Thickness=1.25 _0x23eb9ec2.Color=Color3.fromRGB(126,94,240) _0x23eb9ec2.Transparency=0.12 _0x23eb9ec2.ApplyStrokeMode=Enum.ApplyStrokeMode.Border _0x23eb9ec2.Parent=_b_vdgkncw end local _0x716a4=105 if IIIl1I1IlIIll.ShowDiscord then local _0x7e839d=Instance.new("TextButton",_0xf5c50) _0x7e839d.Size=UDim2.new(0.85,0,0,35) _0x7e839d.Position=UDim2.new(0.075,0,0,_0x716a4) _0x7e839d.Text="      JOIN DISCORD" _0x7e839d.Font="GothamBold" _0x7e839d.TextSize=14 _0x7e839d.BackgroundColor3=Color3.fromRGB(88,101,242) _0x7e839d.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",_0x7e839d) _0x6b636734(_0x7e839d) local _eowehivfz=Instance.new("ImageLabel",_0x7e839d) _eowehivfz.Size=UDim2.new(0,20,0,20) _eowehivfz.Position=UDim2.new(0.1,0,0.5,-10) _eowehivfz.BackgroundTransparency=1 _eowehivfz.Image="rbxassetid://18505728201" _0x7e839d.MouseButton1Click:Connect(function() _0x83520(IIIl1I1IlIIll.DiscordURL) local _0xcda5e=_0xf5c50:FindFirstChild("StatusLabel") if _0xcda5e then _0xcda5e.Text="Discord Link Copied!" _0xcda5e.TextColor3=Color3.fromRGB(88,101,242) end local _ogyqugzcerqwn=string.match(IIIl1I1IlIIll.DiscordURL,"discord%.gg/([%w-]+)") if syn and syn.request and _ogyqugzcerqwn then syn.request({Url="http://localhost:1111/discord?invite=".._ogyqugzcerqwn,Method="GET"}) end end) _0x716a4=_0x716a4+45 end if IIIl1I1IlIIll.ShowInstagram then local _bo_bz__wq=Instance.new("TextButton",_0xf5c50) _bo_bz__wq.Size=UDim2.new(0.85,0,0,35) _bo_bz__wq.Position=UDim2.new(0.075,0,0,_0x716a4) _bo_bz__wq.Text="      FOLLOW INSTAGRAM" _bo_bz__wq.Font="GothamBold" _bo_bz__wq.TextSize=14 _bo_bz__wq.BackgroundColor3=Color3.fromRGB(225,48,108) _bo_bz__wq.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",_bo_bz__wq) _0x6b636734(_bo_bz__wq) local _0x1896=Instance.new("ImageLabel",_bo_bz__wq) _0x1896.Size=UDim2.new(0,20,0,20) _0x1896.Position=UDim2.new(0.1,0,0.5,-10) _0x1896.BackgroundTransparency=1 _0x1896.Image="rbxassetid://18355586382" _bo_bz__wq.MouseButton1Click:Connect(function() _0x83520(IIIl1I1IlIIll.InstagramURL) local _lI1Il11I11=_0xf5c50:FindFirstChild("StatusLabel") if _lI1Il11I11 then _lI1Il11I11.Text="Instagram Link Copied!" _lI1Il11I11.TextColor3=Color3.fromRGB(225,48,108) end end) _0x716a4=_0x716a4+45 end if IIIl1I1IlIIll.ShowYoutube then local Il1IIIIIllIll=Instance.new("TextButton",_0xf5c50) Il1IIIIIllIll.Size=UDim2.new(0.85,0,0,35) Il1IIIIIllIll.Position=UDim2.new(0.075,0,0,_0x716a4) Il1IIIIIllIll.Text="      SUBSCRIBE YOUTUBE" Il1IIIIIllIll.Font="GothamBold" Il1IIIIIllIll.TextSize=14 Il1IIIIIllIll.BackgroundColor3=Color3.fromRGB(255,0,0) Il1IIIIIllIll.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",Il1IIIIIllIll) _0x6b636734(Il1IIIIIllIll) local _wllvongvnb_=Instance.new("ImageLabel",Il1IIIIIllIll) _wllvongvnb_.Size=UDim2.new(0,20,0,20) _wllvongvnb_.Position=UDim2.new(0.1,0,0.5,-10) _wllvongvnb_.BackgroundTransparency=1 _wllvongvnb_.Image="rbxassetid://82532989017804" Il1IIIIIllIll.MouseButton1Click:Connect(function() _0x83520(IIIl1I1IlIIll.YoutubeURL) local _0x930ab854=_0xf5c50:FindFirstChild("StatusLabel") if _0x930ab854 then _0x930ab854.Text="YouTube Link Copied!" _0x930ab854.TextColor3=Color3.fromRGB(255,0,0) end end) _0x716a4=_0x716a4+45 end local _hhlhjutn=Instance.new("TextBox",_0xf5c50) _hhlhjutn.Size=UDim2.new(0.85,0,0,40) _hhlhjutn.Position=UDim2.new(0.075,0,0,_0x716a4+15) _hhlhjutn.PlaceholderText="Enter your Hydrogen key..." _hhlhjutn.Text="" _hhlhjutn.Font=Enum.Font.GothamSemibold _hhlhjutn.TextSize=14 _hhlhjutn.BackgroundColor3=Color3.fromRGB(23,37,70) _hhlhjutn.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",_hhlhjutn) local _dbcswcj_stwp_=Instance.new("TextButton",_0xf5c50) _dbcswcj_stwp_.Size=UDim2.new(0.4,0,0,40) _dbcswcj_stwp_.Position=UDim2.new(0.075,0,0,_0x716a4+65) _dbcswcj_stwp_.Text="VERIFY KEY" _dbcswcj_stwp_.Font="GothamBold" _dbcswcj_stwp_.TextSize=14 _dbcswcj_stwp_.BackgroundColor3=Color3.fromRGB(111,72,220) _dbcswcj_stwp_.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",_dbcswcj_stwp_) local _llfppmz=Instance.new("TextButton",_0xf5c50) _llfppmz.Size=UDim2.new(0.4,0,0,40) _llfppmz.Position=UDim2.new(0.525,0,0,_0x716a4+65) _llfppmz.Text="GET KEY" _llfppmz.Font="GothamBold" _llfppmz.TextSize=14 _llfppmz.BackgroundColor3=Color3.fromRGB(39,54,91) _llfppmz.TextColor3=Color3.new(1,1,1) Instance.new("UICorner",_llfppmz) local _0x9e3ba8d=Instance.new("TextLabel",_0xf5c50) _0x9e3ba8d.Name="StatusLabel" _0x9e3ba8d.Size=UDim2.new(1,0,0,30) _0x9e3ba8d.Position=UDim2.new(0,0,0,_0x716a4+115) _0x9e3ba8d.BackgroundTransparency=1 _0x9e3ba8d.Text="Waiting for license key..." _0x9e3ba8d.TextColor3=Color3.fromRGB(150,150,150) _0x9e3ba8d.Font=Enum.Font.Gotham _0x9e3ba8d.TextSize=12 _0xf5c50.Size=UDim2.new(0,360,0,_0x716a4+160) _dbcswcj_stwp_.MouseButton1Click:Connect(function() local _0x60b137=_hhlhjutn.Text if _0x60b137=="" then _0x9e3ba8d.Text="Enter a key!" return end _0x9e3ba8d.Text="Verifying..." local IIIII111I1ll11,_0xfb46=Illll1Il11lII1(_0x60b137) if IIIII111I1ll11 then _0x9e3ba8d.Text="Success! Loading..." _0x9e3ba8d.TextColor3=Color3.fromRGB(0,255,100) task.wait(0.5) _snepperjxoj:Destroy() _tocodxzjhnu() else _0x9e3ba8d.Text=_0xfb46 _0x9e3ba8d.TextColor3=Color3.fromRGB(255,50,50) end end) _llfppmz.MouseButton1Click:Connect(function() _0x9e3ba8d.Text="Getting Link..." local _0x6ae1d7,_0x4a63=_ixlfpft() if _0x6ae1d7 then _0x83520(_0x4a63) _0x9e3ba8d.Text="Link Copied!" _0x9e3ba8d.TextColor3=Color3.fromRGB(174,153,255) else _0x9e3ba8d.Text=tostring(_0x4a63) _0x9e3ba8d.TextColor3=Color3.fromRGB(255,100,100) end end) if isfile and isfile(IIIl1I1IlIIll.KeyFileName) then local I11I1lIlI=readfile(IIIl1I1IlIIll.KeyFileName) if I11I1lIlI~="" then _0x9e3ba8d.Text="Found saved key, verifying..." task.spawn(function() local _0x784ff,_0x9ae7470=Illll1Il11lII1(I11I1lIlI) if _0x784ff then _0x9e3ba8d.Text="Auto-login success!" _0x9e3ba8d.TextColor3=Color3.fromRGB(0,255,100) task.wait(0.5) _snepperjxoj:Destroy() _tocodxzjhnu() else _0x9e3ba8d.Text="Saved key expired or invalid." _0x9e3ba8d.TextColor3=Color3.fromRGB(255,150,0) end end) end end end local _0xd677=game:GetService("Players").LocalPlayer local _lI11IlIl1=_0xd677:WaitForChild("PlayerGui") if _lI11IlIl1:FindFirstChild(IIIl1I1IlIIll.MainGuiName) then _tocodxzjhnu() return end _0x14b45e()
+--[[
+    ================================================================
+    [ HYDROGEN PROJECT NEXT | KEY SYSTEM ]
+    Website: https://oybofficial.com/
+    Builder: https://oybofficial.com/keysystem
+    YouTube: https://youtube.com/@OYBOfficial
+    Discord: https://discord.gg/kT55J724BK
+    ================================================================
+]]
+local Config = {
+    -- Platoboost service configuration
+    ServiceId       = 38641,
+    -- Keep this value local. Do not commit your API secret to a public repository.
+    PlatoSecret     = "f2f58055-26ad-4e9a-91e1-f57d8a8afe03",
+
+    -- Must match the guard at the top of Hydrogen_Main.lua
+    Secret          = "Hydrogen125125",
+
+    -- Set this after uploading Hydrogen_Main.lua to your repository.
+    MainScriptURL   = "https://raw.githubusercontent.com/yCheatersCompany/keysysteam/refs/heads/main/script.lua",
+
+    -- Add your own social links before enabling these buttons.
+    ShowDiscord     = false,
+    DiscordURL      = "",
+    ShowInstagram   = false,
+    InstagramURL    = "",
+    ShowYoutube     = false,
+    YoutubeURL      = "",
+
+    KeyFileName     = "HydrogenKey.txt",
+    OldGuiName      = "",
+    MainGuiName     = "",
+    HubName         = "HYDROGEN PROJECT NEXT",
+    HubDescription  = "KEY AUTHENTICATION  |  PLATOBOOST"
+}
+
+-------------------------------------------------------------------------------
+--! LIBRARIES (JSON & CRYPTOGRAPHY) - DO NOT MODIFY
+-------------------------------------------------------------------------------
+local a=2^32;local b=a-1;local function c(d,e)local f,g=0,1;while d~=0 or e~=0 do local h,i=d%2,e%2;local j=(h+i)%2;f=f+j*g;d=math.floor(d/2)e=math.floor(e/2)g=g*2 end;return f%a end;local function k(d,e,l,...)local m;if e then d=d%a;e=e%a;m=c(d,e)if l then m=k(m,l,...)end;return m elseif d then return d%a else return 0 end end;local function n(d,e,l,...)local m;if e then d=d%a;e=e%a;m=(d+e-c(d,e))/2;if l then m=n(m,l,...)end;return m elseif d then return d%a else return b end end;local function o(p)return b-p end;local function q(d,r)if r<0 then return lshift(d,-r)end;return math.floor(d%2^32/2^r)end;local function s(p,r)if r>31 or r<-31 then return 0 end;return q(p%a,r)end;local function lshift(d,r)if r<0 then return s(d,-r)end;return d*2^r%2^32 end;local function t(p,r)p=p%a;r=r%32;local u=n(p,2^r-1)return s(p,r)+lshift(u,32-r)end;local v={0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2}local function w(x)return string.gsub(x,".",function(l)return string.format("%02x",string.byte(l))end)end;local function y(z,A)local x=""for B=1,A do local C=z%256;x=string.char(C)..x;z=(z-C)/256 end;return x end;local function D(x,B)local A=0;for B=B,B+3 do A=A*256+string.byte(x,B)end;return A end;local function E(F,G)local H=64-(G+9)%64;G=y(8*G,8)F=F.."\128"..string.rep("\0",H)..G;assert(#F%64==0)return F end;local function I(J)J[1]=0x6a09e667;J[2]=0xbb67ae85;J[3]=0x3c6ef372;J[4]=0xa54ff53a;J[5]=0x510e527f;J[6]=0x9b05688c;J[7]=0x1f83d9ab;J[8]=0x5be0cd19;return J end;local function K(F,B,J)local L={}for M=1,16 do L[M]=D(F,B+(M-1)*4)end;for M=17,64 do local N=L[M-15]local O=k(t(N,7),t(N,18),s(N,3))N=L[M-2]L[M]=(L[M-16]+O+L[M-7]+k(t(N,17),t(N,19),s(N,10)))%a end;local d,e,l,P,Q,R,S,T=J[1],J[2],J[3],J[4],J[5],J[6],J[7],J[8]for B=1,64 do local O=k(t(d,2),t(d,13),t(d,22))local U=k(n(d,e),n(d,l),n(e,l))local V=(O+U)%a;local W=k(t(Q,6),t(Q,11),t(Q,25))local X=k(n(Q,R),n(o(Q),S))local Y=(T+W+X+v[B]+L[B])%a;T=S;S=R;R=Q;Q=(P+Y)%a;P=l;l=e;e=d;d=(Y+V)%a end;J[1]=(J[1]+d)%a;J[2]=(J[2]+e)%a;J[3]=(J[3]+l)%a;J[4]=(J[4]+P)%a;J[5]=(J[5]+Q)%a;J[6]=(J[6]+R)%a;J[7]=(J[7]+S)%a;J[8]=(J[8]+T)%a end;local function Z(F)F=E(F,#F)local J=I({})for B=1,#F,64 do K(F,B,J)end;return w(y(J[1],4)..y(J[2],4)..y(J[3],4)..y(J[4],4)..y(J[5],4)..y(J[6],4)..y(J[7],4)..y(J[8],4))end;local e;local l={["\\"]="\\",["\""]="\"",["\b"]="b",["\f"]="f",["\n"]="n",["\r"]="r",["\t"]="t"}local P={["/"]="/"}for Q,R in pairs(l)do P[R]=Q end;local S=function(T)return"\\"..(l[T]or string.format("u%04x",T:byte()))end;local B=function(M)return"null"end;local v=function(M,z)local _={}z=z or{}if z[M]then error("circular reference")end;z[M]=true;if rawget(M,1)~=nil or next(M)==nil then local A=0;for Q in pairs(M)do if type(Q)~="number"then error("invalid table: mixed or invalid key types")end;A=A+1 end;if A~=#M then error("invalid table: sparse array")end;for a0,R in ipairs(M)do table.insert(_,e(R,z))end;z[M]=nil;return"["..table.concat(_,",").."]"else for Q,R in pairs(M)do if type(Q)~="string"then error("invalid table: mixed or invalid key types")end;table.insert(_,e(Q,z)..":"..e(R,z))end;z[M]=nil;return"{"..table.concat(_,",").."}"end end;local g=function(M)return'"'..M:gsub('[%z\1-\31\\\"]',S)..'"'end;local a1=function(M)if M~=M or M<=-math.huge or M>=math.huge then error("unexpected number value '"..tostring(M).."'")end;return string.format("%.14g",M)end;local j={["nil"]=B,["table"]=v,["string"]=g,["number"]=a1,["boolean"]=tostring}e=function(M,z)local x=type(M)local a2=j[x]if a2 then return a2(M,z)end;error("unexpected type '"..x.."'")end;local a3=function(M)return e(M)end;local a4;local N=function(...)local _={}for a0=1,select("#",...)do _[select(a0,...)]=true end;return _ end;local L=N(" ","\t","\r","\n")local p=N(" ","\t","\r","\n","]","}",",")local a5=N("\\","/",'"',"b","f","n","r","t","u")local m=N("true","false","null")local a6={["true"]=true,["false"]=false,["null"]=nil}local a7=function(a8,a9,aa,ab)for a0=a9,#a8 do if aa[a8:sub(a0,a0)]~=ab then return a0 end end;return#a8+1 end;local ac=function(a8,a9,J)local ad=1;local ae=1;for a0=1,a9-1 do ae=ae+1;if a8:sub(a0,a0)=="\n"then ad=ad+1;ae=1 end end;error(string.format("%s at line %d col %d",J,ad,ae))end;local af=function(A)local a2=math.floor;if A<=0x7f then return string.char(A)elseif A<=0x7ff then return string.char(a2(A/64)+192,A%64+128)elseif A<=0xffff then return string.char(a2(A/4096)+224,a2(A%4096/64)+128,A%64+128)elseif A<=0x10ffff then return string.char(a2(A/262144)+240,a2(A%262144/4096)+128,a2(A%4096/64)+128,A%64+128)end;error(string.format("invalid unicode codepoint '%x'",A))end;local ag=function(ah)local ai=tonumber(ah:sub(1,4),16)local aj=tonumber(ah:sub(7,10),16)if aj then return af((ai-0xd800)*0x400+aj-0xdc00+0x10000)else return af(ai)end end;local ak=function(a8,a0)local _=""local al=a0+1;local Q=al;while al<=#a8 do local am=a8:byte(al)if am<32 then ac(a8,al,"control character in string")elseif am==92 then _=_..a8:sub(Q,al-1)al=al+1;local T=a8:sub(al,al)if T=="u"then local an=a8:match("^[dD][89aAbB]%x%x\\u%x%x%x%x",al+1)or a8:match("^%x%x%x%x",al+1)or ac(a8,al-1,"invalid unicode escape in string")_=_..ag(an)al=al+#an else if not a5[T]then ac(a8,al-1,"invalid escape char '"..T.."' in string")end;_=_..P[T]end;Q=al+1 elseif am==34 then _=_..a8:sub(Q,al-1)return _,al+1 end;al=al+1 end;ac(a8,a0,"expected closing quote for string")end;local ao=function(a8,a0)local am=a7(a8,a0,p)local ah=a8:sub(a0,am-1)local A=tonumber(ah)if not A then ac(a8,a0,"invalid number '"..ah.."'")end;return A,am end;local ap=function(a8,a0)local am=a7(a8,a0,p)local aq=a8:sub(a0,am-1)if not m[aq]then ac(a8,a0,"invalid literal '"..aq.."'")end;return a6[aq],am end;local ar=function(a8,a0)local _={}local A=1;a0=a0+1;while 1 do local am;a0=a7(a8,a0,L,true)if a8:sub(a0,a0)=="]"then a0=a0+1;break end;am,a0=a4(a8,a0)_[A]=am;A=A+1;a0=a7(a8,a0,L,true)local as=a8:sub(a0,a0)a0=a0+1;if as=="]"then break end;if as~=","then ac(a8,a0,"expected ']' or ','")end end;return _,a0 end;local at=function(a8,a0)local _={}a0=a0+1;while 1 do local au,M;a0=a7(a8,a0,L,true)if a8:sub(a0,a0)=="}"then a0=a0+1;break end;if a8:sub(a0,a0)~='"'then ac(a8,a0,"expected string for key")end;au,a0=a4(a8,a0)a0=a7(a8,a0,L,true)if a8:sub(a0,a0)~=":"then ac(a8,a0,"expected ':' after key")end;a0=a7(a8,a0+1,L,true)M,a0=a4(a8,a0)_[au]=M;a0=a7(a8,a0,L,true)local as=a8:sub(a0,a0)a0=a0+1;if as=="}"then break end;if as~=","then ac(a8,a0,"expected '}' or ','")end end;return _,a0 end;local av={['"']=ak,["0"]=ao,["1"]=ao,["2"]=ao,["3"]=ao,["4"]=ao,["5"]=ao,["6"]=ao,["7"]=ao,["8"]=ao,["9"]=ao,["-"]=ao,["t"]=ap,["f"]=ap,["n"]=ap,["["]=ar,["{"]=at}a4=function(a8,a9)local as=a8:sub(a9,a9)local a2=av[as]if a2 then return a2(a8,a9)end;ac(a8,a9,"unexpected character '"..as.."'")end;local aw=function(a8)if type(a8)~="string"then error("expected argument of type string, got "..type(a8))end;local _,a9=a4(a8,a7(a8,1,L,true))a9=a7(a8,a9,L,true)if a9<=#a8 then ac(a8,a9,"trailing garbage")end;return _ end;
+local lEncode, lDecode, lDigest = a3, aw, Z;
+
+-------------------------------------------------------------------------------
+--! CORE FUNCTIONS (REQUESTS & VERIFICATION)
+-------------------------------------------------------------------------------
+
+local useNonce = true 
+
+local function safeRequest(options)
+    local req = request or http_request or syn_request or (http and http.request )
+    if not req then return nil, "HTTP requests not supported" end
+    local success, response = pcall(function() return req(options) end)
+    if success and type(response) == "table" then 
+        return response 
+    else 
+       
+        return nil, "Connection Error: " .. tostring(response or "Unknown") 
+    end
+end
+
+local fSetClipboard = setclipboard or toclipboard or function() end
+local fStringChar, fToString, fOsTime, fMathRandom, fMathFloor = string.char, tostring, os.time, math.random, math.floor
+local fGetHwid = gethwid or function() return game:GetService("RbxAnalyticsService"):GetClientId() end
+
+local cachedLink, cachedTime = "", 0
+local host = "https://api.platoboost.com"
+
+local function checkConnectivity( )
+    local response, err = safeRequest({Url = host .. "/public/connectivity", Method = "GET"})
+    if not response or (response.StatusCode ~= 200 and response.StatusCode ~= 429) then
+        host = "https://api.platoboost.net"
+        local fallbackResponse, fallbackErr = safeRequest({Url = host .. "/public/connectivity", Method = "GET"})
+        if not fallbackResponse then
+            return false 
+        end
+    end
+    return true
+end
+
+local function generateNonce()
+    local str = ""
+    for _ = 1, 16 do str = str .. fStringChar(fMathFloor(fMathRandom() * (122 - 97 + 1)) + 97) end
+    return str
+end
+
+local function cacheLink()
+    local isConnected = checkConnectivity()
+    if not isConnected then
+        return false, "Delta/Network Error! Use VPN or change Executor."
+    end
+    
+    if cachedTime + (10*60) < fOsTime() then
+        local response, err = safeRequest({
+            Url = host .. "/public/start",
+            Method = "POST",
+            Body = lEncode({service = Config.ServiceId, identifier = lDigest(fGetHwid())}),
+            Headers = {["Content-Type"] = "application/json"}
+        })
+        if response and response.StatusCode == 200 then
+            local decoded = lDecode(response.Body)
+            if decoded.success then
+                cachedLink = decoded.data.url
+                cachedTime = fOsTime()
+                return true, cachedLink
+            end
+        end
+        return false, err or "Server Unreachable"
+    end
+    return true, cachedLink
+end
+
+local function redeemKey(key)
+    key = tostring(key or ""):gsub("^%s+", ""):gsub("%s+$", "")
+    if key == "" then
+        return false, "Enter a key first."
+    end
+
+    if not checkConnectivity() then
+        return false, "Platoboost is unreachable. Check your connection."
+    end
+
+    local nonce = generateNonce()
+    local identifier = lDigest(fGetHwid())
+    local endpoint = host .. "/public/whitelist/" .. fToString(Config.ServiceId)
+        .. "?identifier=" .. identifier .. "&key=" .. key
+    if useNonce then
+        endpoint = endpoint .. "&nonce=" .. nonce
+    end
+
+    local response, err = safeRequest({Url = endpoint, Method = "GET"})
+    if response and response.StatusCode == 200 then
+        local ok, decoded = pcall(lDecode, response.Body)
+        if ok and decoded and decoded.success == true and decoded.data and decoded.data.valid == true then
+            if useNonce and decoded.data.hash ~= lDigest("true" .. "-" .. nonce .. "-" .. Config.PlatoSecret) then
+                return false, "Integrity check failed."
+            end
+            if writefile then pcall(writefile, Config.KeyFileName, key) end
+            return true, "Success"
+        end
+        if not (key:sub(1, 4) == "KEY_") then
+            return false, (ok and decoded and decoded.message) or "Invalid key."
+        end
+    elseif response and response.StatusCode == 429 then
+        return false, "Rate limited. Wait a moment and retry."
+    elseif not response then
+        return false, err or "Connection error."
+    end
+
+    -- New KEY_ licenses may need to be redeemed once before whitelist validation succeeds.
+    if key:sub(1, 4) == "KEY_" then
+        local redeemNonce = generateNonce()
+        local body = {identifier = identifier, key = key}
+        if useNonce then body.nonce = redeemNonce end
+        local redeemResponse, redeemErr = safeRequest({
+            Url = host .. "/public/redeem/" .. fToString(Config.ServiceId),
+            Method = "POST",
+            Body = lEncode(body),
+            Headers = {["Content-Type"] = "application/json"}
+        })
+        if redeemResponse and redeemResponse.StatusCode == 200 then
+            local ok, decoded = pcall(lDecode, redeemResponse.Body)
+            if ok and decoded and decoded.success and decoded.data and decoded.data.valid then
+                if useNonce and decoded.data.hash ~= lDigest("true" .. "-" .. redeemNonce .. "-" .. Config.PlatoSecret) then
+                    return false, "Integrity check failed."
+                end
+                if writefile then pcall(writefile, Config.KeyFileName, key) end
+                return true, "Success"
+            end
+            return false, (ok and decoded and decoded.message) or "Key redemption failed."
+        end
+        return false, redeemErr or "Key redemption failed."
+    end
+    return false, "Invalid key."
+end
+
+-------------------------------------------------------------------------------
+--! GUI & MAIN SCRIPT EXECUTION
+-------------------------------------------------------------------------------
+
+local function StartMainScript()
+    if Config.MainScriptURL == "PASTE_RAW_GITHUB_URL_HERE" or not Config.MainScriptURL:match("^https://raw%.githubusercontent%.com/") then
+        warn("[Hydrogen] Configure MainScriptURL with the raw GitHub URL before launching.")
+        return
+    end
+    local player = game:GetService("Players").LocalPlayer
+    local pGui = player:WaitForChild("PlayerGui")
+    
+    if pGui:FindFirstChild(Config.OldGuiName) then 
+        pGui[Config.OldGuiName]:Destroy() 
+        task.wait(0.1)
+    end
+    
+    _G[Config.Secret] = true 
+    
+    loadstring(game:HttpGet(Config.MainScriptURL))()
+end
+
+local function CreateGUI()
+    local player = game:GetService("Players").LocalPlayer
+    local coreGui = game:GetService("CoreGui")
+    local targetParent = pcall(function() return coreGui end) and coreGui or player:WaitForChild("PlayerGui")
+    
+    if targetParent:FindFirstChild("Hydrogen_KeySystem") then targetParent.Hydrogen_KeySystem:Destroy() end
+
+    local ScreenGui = Instance.new("ScreenGui", targetParent)
+    ScreenGui.Name = "Hydrogen_KeySystem"
+    ScreenGui.ResetOnSpawn = false
+    ScreenGui.DisplayOrder = 999
+    ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+    local MainFrame = Instance.new("Frame", ScreenGui)
+    MainFrame.Size = UDim2.new(0, 360, 0, 420)
+    MainFrame.Position = UDim2.new(0.5, -180, 0.5, -210)
+    MainFrame.BackgroundColor3 = Color3.fromRGB(12, 20, 42)
+    MainFrame.BorderSizePixel = 0
+    MainFrame.Active = true;
+    MainFrame.Draggable = true
+    Instance.new("UICorner", MainFrame).CornerRadius = UDim.new(0, 15)
+    
+    local mainStroke = Instance.new("UIStroke", MainFrame)
+    mainStroke.Thickness = 1.5;
+    mainStroke.Color = Color3.fromRGB(91, 75, 170)
+    mainStroke.Transparency = 0.08
+
+    local CloseBtn = Instance.new("TextButton", MainFrame)
+    CloseBtn.Size = UDim2.new(0, 30, 0, 30)
+    CloseBtn.Position = UDim2.new(1, -35, 0, 10)
+    CloseBtn.BackgroundTransparency = 1
+    CloseBtn.Text = "X"
+    CloseBtn.TextColor3 = Color3.fromRGB(255, 50, 50)
+    CloseBtn.Font = Enum.Font.GothamBold
+    CloseBtn.TextSize = 18
+    CloseBtn.ZIndex = 10
+    CloseBtn.MouseButton1Click:Connect(function() ScreenGui:Destroy() end)
+
+    local Title = Instance.new("TextLabel", MainFrame)
+    Title.Size = UDim2.new(1, 0, 0, 50)
+    Title.Text = Config.HubName
+    Title.BackgroundColor3 = Color3.fromRGB(20, 31, 61)
+    Title.TextColor3 = Color3.fromRGB(174, 153, 255)
+    Title.Font = Enum.Font.GothamBold;
+    Title.TextSize = 16
+    Instance.new("UICorner", Title).CornerRadius = UDim.new(0, 15)
+
+    local PromoText = Instance.new("TextLabel", MainFrame)
+    PromoText.Size = UDim2.new(0.9, 0, 0, 50)
+    PromoText.Position = UDim2.new(0.05, 0, 0, 50)
+    PromoText.BackgroundTransparency = 1
+    PromoText.Text = Config.HubDescription
+    PromoText.TextColor3 = Color3.fromRGB(174, 153, 255)
+    PromoText.Font = Enum.Font.GothamBold;
+    PromoText.TextSize = 14
+    PromoText.TextWrapped = true
+
+    local function AddRainbowStroke(parent)
+        local stroke = Instance.new("UIStroke")
+        stroke.Name = "HydrogenAccent"
+        stroke.Thickness = 1.25
+        stroke.Color = Color3.fromRGB(126, 94, 240)
+        stroke.Transparency = 0.12
+        stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+        stroke.Parent = parent
+    end
+
+    local currentYOffset = 105
+
+    if Config.ShowDiscord then
+        local DiscordBtn = Instance.new("TextButton", MainFrame)
+        DiscordBtn.Size = UDim2.new(0.85, 0, 0, 35)
+        DiscordBtn.Position = UDim2.new(0.075, 0, 0, currentYOffset)
+        DiscordBtn.Text = "      JOIN DISCORD"
+        DiscordBtn.Font = "GothamBold";
+        DiscordBtn.TextSize = 14
+        DiscordBtn.BackgroundColor3 = Color3.fromRGB(88, 101, 242)
+        DiscordBtn.TextColor3 = Color3.new(1, 1, 1)
+        Instance.new("UICorner", DiscordBtn)
+        AddRainbowStroke(DiscordBtn)
+
+        local DiscordIcon = Instance.new("ImageLabel", DiscordBtn)
+        DiscordIcon.Size = UDim2.new(0, 20, 0, 20)
+        DiscordIcon.Position = UDim2.new(0.1, 0, 0.5, -10)
+        DiscordIcon.BackgroundTransparency = 1
+        DiscordIcon.Image = "rbxassetid://18505728201"
+        
+        DiscordBtn.MouseButton1Click:Connect(function()
+            fSetClipboard(Config.DiscordURL)
+            local Status = MainFrame:FindFirstChild("StatusLabel")
+            if Status then 
+                Status.Text = "Discord Link Copied!"
+                Status.TextColor3 = Color3.fromRGB(88, 101, 242)
+            end
+            local inviteCode = string.match(Config.DiscordURL, "discord%.gg/([%w-]+)")
+            if syn and syn.request and inviteCode then
+                syn.request({Url = "http://localhost:1111/discord?invite=" .. inviteCode, Method = "GET"})
+            end
+        end)
+        
+        currentYOffset = currentYOffset + 45
+    end
+
+    if Config.ShowInstagram then
+        local InstaBtn = Instance.new("TextButton", MainFrame)
+        InstaBtn.Size = UDim2.new(0.85, 0, 0, 35)
+        InstaBtn.Position = UDim2.new(0.075, 0, 0, currentYOffset)
+        InstaBtn.Text = "      FOLLOW INSTAGRAM"
+        InstaBtn.Font = "GothamBold";
+        InstaBtn.TextSize = 14
+        InstaBtn.BackgroundColor3 = Color3.fromRGB(225, 48, 108)
+        InstaBtn.TextColor3 = Color3.new(1, 1, 1)
+        Instance.new("UICorner", InstaBtn)
+        AddRainbowStroke(InstaBtn)
+
+        local InstaIcon = Instance.new("ImageLabel", InstaBtn)
+        InstaIcon.Size = UDim2.new(0, 20, 0, 20)
+        InstaIcon.Position = UDim2.new(0.1, 0, 0.5, -10)
+        InstaIcon.BackgroundTransparency = 1
+        InstaIcon.Image = "rbxassetid://18355586382"
+        
+        InstaBtn.MouseButton1Click:Connect(function()
+            fSetClipboard(Config.InstagramURL)
+            local Status = MainFrame:FindFirstChild("StatusLabel")
+            if Status then 
+                Status.Text = "Instagram Link Copied!"
+                Status.TextColor3 = Color3.fromRGB(225, 48, 108)
+            end
+        end)
+        
+        currentYOffset = currentYOffset + 45
+    end
+    
+    if Config.ShowYoutube then
+        local YTBtn = Instance.new("TextButton", MainFrame)
+        YTBtn.Size = UDim2.new(0.85, 0, 0, 35)
+        YTBtn.Position = UDim2.new(0.075, 0, 0, currentYOffset)
+        YTBtn.Text = "      SUBSCRIBE YOUTUBE"
+        YTBtn.Font = "GothamBold";
+        YTBtn.TextSize = 14
+        YTBtn.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+        YTBtn.TextColor3 = Color3.new(1, 1, 1)
+        Instance.new("UICorner", YTBtn)
+        AddRainbowStroke(YTBtn)
+
+        local YTIcon = Instance.new("ImageLabel", YTBtn)
+        YTIcon.Size = UDim2.new(0, 20, 0, 20)
+        YTIcon.Position = UDim2.new(0.1, 0, 0.5, -10)
+        YTIcon.BackgroundTransparency = 1
+        YTIcon.Image = "rbxassetid://82532989017804"
+        
+        YTBtn.MouseButton1Click:Connect(function()
+            fSetClipboard(Config.YoutubeURL)
+            local Status = MainFrame:FindFirstChild("StatusLabel")
+            if Status then
+                Status.Text = "YouTube Link Copied!"
+                Status.TextColor3 = Color3.fromRGB(255, 0, 0)
+            end
+        end)
+        
+        currentYOffset = currentYOffset + 45
+    end
+
+    local KeyInput = Instance.new("TextBox", MainFrame)
+    KeyInput.Size = UDim2.new(0.85, 0, 0, 40)
+    KeyInput.Position = UDim2.new(0.075, 0, 0, currentYOffset + 15)
+    KeyInput.PlaceholderText = "Enter your Hydrogen key..."
+    KeyInput.Text = ""
+    KeyInput.Font = Enum.Font.GothamSemibold;
+    KeyInput.TextSize = 14
+    KeyInput.BackgroundColor3 = Color3.fromRGB(23, 37, 70);
+    KeyInput.TextColor3 = Color3.new(1, 1, 1)
+    Instance.new("UICorner", KeyInput)
+
+    local VerifyBtn = Instance.new("TextButton", MainFrame)
+    VerifyBtn.Size = UDim2.new(0.4, 0, 0, 40)
+    VerifyBtn.Position = UDim2.new(0.075, 0, 0, currentYOffset + 65)
+    VerifyBtn.Text = "VERIFY KEY"
+    VerifyBtn.Font = "GothamBold";
+    VerifyBtn.TextSize = 14
+    VerifyBtn.BackgroundColor3 = Color3.fromRGB(111, 72, 220);
+    VerifyBtn.TextColor3 = Color3.new(1, 1, 1)
+    Instance.new("UICorner", VerifyBtn)
+
+    local GetKeyBtn = Instance.new("TextButton", MainFrame)
+    GetKeyBtn.Size = UDim2.new(0.4, 0, 0, 40)
+    GetKeyBtn.Position = UDim2.new(0.525, 0, 0, currentYOffset + 65)
+    GetKeyBtn.Text = "GET KEY"
+    GetKeyBtn.Font = "GothamBold";
+    GetKeyBtn.TextSize = 14
+    GetKeyBtn.BackgroundColor3 = Color3.fromRGB(39, 54, 91);
+    GetKeyBtn.TextColor3 = Color3.new(1, 1, 1)
+    Instance.new("UICorner", GetKeyBtn)
+
+    local Status = Instance.new("TextLabel", MainFrame)
+    Status.Name = "StatusLabel"
+    Status.Size = UDim2.new(1, 0, 0, 30)
+    Status.Position = UDim2.new(0, 0, 0, currentYOffset + 115)
+    Status.BackgroundTransparency = 1
+    Status.Text = "Waiting for license key..."
+    Status.TextColor3 = Color3.fromRGB(150, 150, 150)
+    Status.Font = Enum.Font.Gotham;
+    Status.TextSize = 12
+    
+    MainFrame.Size = UDim2.new(0, 360, 0, currentYOffset + 160)
+
+    VerifyBtn.MouseButton1Click:Connect(function()
+        local key = KeyInput.Text
+        if key == "" then Status.Text = "Enter a key!"; return end
+        Status.Text = "Verifying..."
+        local success, msg = redeemKey(key)
+        if success then
+            Status.Text = "Success! Loading..."
+            Status.TextColor3 = Color3.fromRGB(0, 255, 100)
+            task.wait(0.5)
+            ScreenGui:Destroy()
+            StartMainScript()
+        else
+            Status.Text = msg
+            Status.TextColor3 = Color3.fromRGB(255, 50, 50)
+        end
+    end)
+
+    GetKeyBtn.MouseButton1Click:Connect(function()
+        Status.Text = "Getting Link..."
+        local success, link = cacheLink()
+        if success then
+            fSetClipboard(link)
+            Status.Text = "Link Copied!"
+            Status.TextColor3 = Color3.fromRGB(174, 153, 255)
+        else
+            Status.Text = tostring(link) 
+            Status.TextColor3 = Color3.fromRGB(255, 100, 100)
+        end
+    end)
+
+    if isfile and isfile(Config.KeyFileName) then
+        local savedKey = readfile(Config.KeyFileName)
+        if savedKey ~= "" then
+            Status.Text = "Found saved key, verifying..."
+            task.spawn(function()
+                local success, msg = redeemKey(savedKey)
+                if success then
+                    Status.Text = "Auto-login success!"
+                    Status.TextColor3 = Color3.fromRGB(0, 255, 100)
+                    task.wait(0.5)
+                    ScreenGui:Destroy()
+                    StartMainScript()
+                else
+                    Status.Text = "Saved key expired or invalid."
+                    Status.TextColor3 = Color3.fromRGB(255, 150, 0)
+                end
+            end)
+        end
+    end
+end
+
+local player = game:GetService("Players").LocalPlayer
+local pGui = player:WaitForChild("PlayerGui")
+
+if pGui:FindFirstChild(Config.MainGuiName) then
+    StartMainScript() 
+    return
+end
+
+CreateGUI()
